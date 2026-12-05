@@ -1,2 +1,2 @@
 # stratusOS
-idk
+So basically i used v0
